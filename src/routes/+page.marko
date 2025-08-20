@@ -1,0 +1,11 @@
+<h1>Dismiss me</h1>
+
+<let/messages=["apples", "oranges", "bananas"]>
+
+<for|message, index| of=messages>
+  <dismissable onDismiss() {
+    messages = [...messages.slice(0, index), ...messages.slice(index + 1)];
+  }>
+    $!{message}
+  </dismissable>
+</for>

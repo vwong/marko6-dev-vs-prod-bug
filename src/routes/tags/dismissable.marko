@@ -1,0 +1,14 @@
+export interface Input {
+  onDismiss?: () => void;
+  content: Marko.Body;
+}
+
+<div>
+  <${input.content}/>
+
+  <if=input.onDismiss>
+    <button onClick=input.onDismiss>
+      x
+    </button>
+  </if>
+</div>
